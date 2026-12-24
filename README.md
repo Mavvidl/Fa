@@ -1,4 +1,8 @@
-FaFs — Fractal File System
+FaFs — Fâ File System
+
+**Le Fâ est un système divinatoire ancestral, une philosophie et une science géomantique reconnue par l'UNESCO comme Patrimoine Culturel Immatériel de l'Humanité**
+
+***le Fâ repose tout comme la geométrie fractale sur la récursivité (un processus qui s'applique à lui-même en boucle) et l'autosimilarité (une structure dont chaque partie reproduit le tout à une échelle différente)***
 
 <p align="center">
 <img src="docs/images/fafs-logo.png" alt="FaFs Logo" width="200">
@@ -16,7 +20,7 @@ FaFs — Fractal File System
 
 1. Overview
 
-FaFs (Fractal File System) is an experimental cross-platform file system written in Rust, designed around fractal geometry and spatial data organization.
+FaFs (Fâ File System) is an experimental cross-platform file system written in Rust, designed around fractal geometry and spatial data organization.
 
 Its objective is to explore how mathematical structures such as Hilbert curves and Sierpinski geometries can improve:
 
@@ -115,6 +119,8 @@ Modular Rust architecture.
 Testability without physical disks.
 Persistent and recoverable metadata.
 Performance measured through benchmarks.
+
+
 4. Project Structure
 text
 fafs/
@@ -349,6 +355,7 @@ macOS backend
 Performance benchmarks
 Filesystem integrity testing
 Production-readiness evaluation
+
 11. Technology Stack
 Technology	Purpose
 Rust	Core implementation
@@ -358,37 +365,38 @@ Criterion.rs	Benchmarking
 Proptest	Property-based testing
 Thiserror	Error handling
 LLVM Coverage	Code coverage
+
 12. Building FaFs
 
 Clone the repository:
 
 bash
 git clone https://github.com/YOUR_USERNAME/fafs.git
-cd fafs
+`cd fafs`
 
 
 Build:
 
 bash
-cargo build
+`cargo build`
 
 
 Run tests:
 
 bash
-cargo test
+`cargo test`
 
 
 Run the demonstration:
 
 bash
-cargo run
+`cargo run`
 
 
 Build an optimized binary:
 
 bash
-cargo build --release
+`cargo build --release`
 
 13. Project Vision
 
@@ -414,6 +422,7 @@ Run cargo clippy.
 Run the complete test suite.
 Include tests for new functionality.
 Document architectural changes.
+
 15. License
 
 FaFs is distributed under the MIT License.
@@ -425,3 +434,11 @@ FaFs is distributed under the MIT License.
 <p align="center">
 Built with Rust.
 </p>
+
+
+
+
+
+**--------------------------------------------------------------------------------------**
+
+**L'application de la récursivité et de la géométrie fractale permet d'améliorer radicalement les performances d'un système de fichiers en remplaçant les listes linéaires lentes (comme celles de FAT32 ou exFAT) par des structures arborescentes autosimilaires (comme les arbres B+ ou les arbres fractals) qui accélèrent la recherche et limitent la fragmentation.**
